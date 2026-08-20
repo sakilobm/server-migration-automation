@@ -1,0 +1,24 @@
+# Archives & Backup Bundles
+*.tar.gz
+*.tgz
+*.sql
+*.sql.gz
+
+# Generated Discovery Reports & Migration Backups
+migration-report-*
+migration-backup-*
+restore-*
+
+# Logs & Temp Files
+*.log
+/tmp/
+
+# Secret / Key Files
+*.key
+*.pem
+id_ed25519*
+id_rsa*
+
+# OS / Editor Files
+.DS_Store
+*.swp
